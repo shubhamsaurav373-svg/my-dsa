@@ -1,0 +1,11 @@
+'5168249'
+def bbl_srt(num):
+  n=len(num)
+  for i in range(n-2,-1,-1):
+    for j in range(0, i+1):
+      if num[j]>num[j+1]: 
+        num[j], num[j+1] = num[j+1], num[j]
+num=[5,1,6,8,2,4,9]    
+bbl_srt(num)
+print(num)
+            
